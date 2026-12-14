@@ -4,4 +4,4 @@ Mainly, my solutions and practice exercises from the 30 Days of Python challenge
 
 ## Recommended Snippets
 
-sortCountries.py, secInLife.py, circle.py. regex.py
+sortCountries.py, secInLife.py, circle.py, regex.py
