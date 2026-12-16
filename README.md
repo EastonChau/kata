@@ -16,4 +16,3 @@ This repository stores my Python exercises, mini-projects, and problem-solving s
 In other, fireAnimation.py creates an ASCII fire animation in the terminal.
 
 ![fire animation](/other/fire.gif)
-
