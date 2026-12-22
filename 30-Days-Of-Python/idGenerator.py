@@ -1,3 +1,5 @@
+#generates random ids using ascii characters in string module
+
 import string
 from random import random, randint
 import secrets
